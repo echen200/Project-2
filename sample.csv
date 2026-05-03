@@ -1,0 +1,4 @@
+country,year,electricity_and_heat_co2_emissions,electricity_and_heat_co2_emissions_per_capita,energy_co2_emissions,energy_co2_emissions_per_capita,total_co2_emissions_excluding_lucf,total_co2_emissions_excluding_lucf_per_capita
+USA,2020,100.0,2.0,200.0,3.0,300.0,4.0
+Canada,2020,50.0,1.0,75.0,2.0,125.0,3.0
+Mexico,2021,,0.5,60.0,1.5,90.0,2.5
